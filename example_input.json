@@ -1,0 +1,30 @@
+{
+  "today": "2025-12-18",
+  "courses": [
+    {"id": "CS101", "credits": 3},
+    {"id": "MATH220", "credits": 4}
+  ],
+  "assignments": [
+    {"course_id": "CS101", "title": "Project milestone", "due": "2025-12-22", "estimated_hours": 8},
+    {"course_id": "MATH220", "title": "Problem set 7", "due": "2025-12-20", "estimated_hours": 5},
+    {"course_id": "CS101", "title": "Reading reflection", "due": "2025-12-21", "estimated_hours": 2}
+  ],
+  "exams": [
+    {"course_id": "MATH220", "date": "2025-12-23", "estimated_study_hours": 6}
+  ],
+  "sleep_log": [
+    {"date": "2025-12-14", "hours": 6.5},
+    {"date": "2025-12-15", "hours": 6.0},
+    {"date": "2025-12-16", "hours": 6.2},
+    {"date": "2025-12-17", "hours": 6.8}
+  ],
+  "work_shifts": [
+    {"date": "2025-12-19", "hours": 4},
+    {"date": "2025-12-21", "hours": 3}
+  ],
+  "stress_log": [
+    {"date": "2025-12-16", "level": 4},
+    {"date": "2025-12-17", "level": 4}
+  ],
+  "time_availability": {"hours_per_week": 28, "days_per_week": 7}
+}
